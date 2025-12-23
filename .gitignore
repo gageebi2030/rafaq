@@ -1,0 +1,11 @@
+node_modules
+dist
+build
+.next
+.expo
+.expo-shared
+.env
+.env.*
+coverage
+.DS_Store
+*.log

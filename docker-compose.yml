@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: rafeeqn_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: rafeeqn
+      POSTGRES_PASSWORD: rafeeqn_pass
+      POSTGRES_DB: rafeeqn
+    ports:
+      - "5432:5432"
+    volumes:
+      - rafeeqn_pg:/var/lib/postgresql/data
+
+volumes:
+  rafeeqn_pg:
